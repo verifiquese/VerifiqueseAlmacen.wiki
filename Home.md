@@ -1,6 +1,6 @@
 # Bienvenido al Wiki de VerifiqueseAlmacen!
 
-Esta aplicación le permite a cualquier usuario de los servicios Premium de la App Verifíquese Cédula almacenar los datos obtenidos del Documento de Identidad escaneado con la Aplicación.  Para ver cómo funciona la versión, ver este video en Youtube:  https://www.youtube.com/watch?v=h098tUeYXYo
+Esta aplicación le permite a cualquier usuario de los servicios Premium de la App Verifíquese Cédula, almacenar los datos obtenidos del Documento de Identidad escaneado con la Aplicación.  Para ver cómo funciona la versión, ver este video en Youtube:  https://www.youtube.com/watch?v=h098tUeYXYo
 
 El objetivo de este proyecto es que los usuarios puedan instalar en sus equipos o servidores en internet su propia aplicación para almacenar los datos de la Aplicación y poder tener el control de la base de datos generada al escanear el documento.
 
